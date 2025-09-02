@@ -1,0 +1,55 @@
+.background-container {
+  background: linear-gradient(to right, #f9d423, #e2a139);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-container {
+  background-color: white;
+  border-radius: 15px;
+  height: 700px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  color: #a35200;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  text-align: center;
+}
+.para-1 {
+  color: #334155;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  text-align: center;
+}
+.image-one {
+  height: 120px;
+  width: 120px;
+  text-align: center;
+}
+.btn {
+  background-color: #e2a139;
+  color: #a35200;
+  height: 45px;
+  width: 80px;
+  border-radius: 6px;
+  border-style: none;
+  font-weight: bold;
+  margin-right: 4px;
+}
+.para-2 {
+  color: #475569;
+  font-size: 25px;
+  font-family: 'Roboto';
+}
+.Result-container {
+  display: inline;
+  flex-direction: column;
+}
